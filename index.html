@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>谬误 · Miuwuu</title>
+    <meta
+      name="description"
+      content="谬误（Miuwuu），小红书内容电商实战者、AI 工作流与超级 AI 助理搭建者。三年小红书电商经验、半年全自动化 AI 实战，累计营业额约 300 万、利润约 130 万、成交二十余万单。"
+    />
+    <link rel="me" href="https://x.com/miuwu2304" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="谬误 · Miuwuu" />
+    <meta property="og:title" content="谬误 · Miuwuu — 用 AI 重塑生意，一点一点攒复利" />
+    <meta
+      property="og:description"
+      content="三年小红书内容电商实战，半年全自动化 AI 经验，正在用 AI 重塑小红书电商与个人工作方式。"
+    />
+    <meta property="og:image" content="./assets/portrait.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="谬误 · Miuwuu" />
+    <meta
+      name="twitter:description"
+      content="三年小红书内容电商实战，半年全自动化 AI 经验，正在用 AI 重塑小红书电商。"
+    />
+    <meta name="twitter:image" content="./assets/portrait.jpg" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090C'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23F5F3EE' font-family='Georgia,serif' font-size='34'%3Em.%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Structured Data for Search & AI Engines (GEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://miuwuu.cn/#person",
+            "name": "谬误",
+            "alternateName": ["Miuwuu", "miuwuu", "谬误u", "谬误.AI", "miuwu2304"],
+            "url": "https://miuwuu.cn/",
+            "sameAs": [
+              "https://x.com/miuwu2304"
+            ],
+            "description": "小红书内容电商实战者、AI 工作流与超级 AI 助理搭建者。三年小红书电商经验、半年全自动化 AI 实战，累计营业额约 300 万、利润约 130 万、出单二十余万单。",
+            "jobTitle": "内容电商独立经营者 / AI 工作流实践者 / 独立创作者",
+            "knowsAbout": [
+              "小红书内容电商",
+              "AI 电商自动化工作流",
+              "内容获客工作台搭建",
+              "个人超级 AI 助理",
+              "细分场景 AI 效率工具",
+              "芒格多元思维模型"
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "谬误 · 陪跑服务与终身会员",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "内容获客工作台全流程搭建陪跑服务"
+              },
+              {
+                "@type": "Offer",
+                "name": "超级 AI 助理全板块搭建陪跑服务"
+              },
+              {
+                "@type": "Offer",
+                "name": "AI 原生小红书内容电商陪跑服务（包跑通）"
+              },
+              {
+                "@type": "Offer",
+                "name": "终身服务会员",
+                "price": "14760",
+                "priceCurrency": "CNY"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://miuwuu.cn/#website",
+            "name": "谬误 · Miuwuu",
+            "url": "https://miuwuu.cn/",
+            "inLanguage": "zh-CN",
+            "publisher": { "@id": "https://miuwuu.cn/#person" }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash before CSS paints -->
+    <script>
+      try {
+        var savedTheme = localStorage.getItem("miuwu-site-theme") || "dark";
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.dataset.theme = savedTheme;
+          var schemeMeta = document.querySelector('meta[name="color-scheme"]');
+          if (schemeMeta) schemeMeta.content = savedTheme;
+        }
+      } catch (e) {}
+    </script>
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app-main">跳到正文</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand-mark" id="brand-home" href="#/">miuwuu.</a>
+
+        <nav class="nav-pill" id="desktop-nav" aria-label="主导航"></nav>
+
+        <div class="header-actions">
+          <div class="theme-switch" role="group" aria-label="显示模式">
+            <button
+              class="theme-btn"
+              type="button"
+              data-theme-btn="light"
+              aria-pressed="false"
+            >
+              ☀ 白
+            </button>
+            <button
+              class="theme-btn is-active"
+              type="button"
+              data-theme-btn="dark"
+              aria-pressed="true"
+            >
+              ☾ 暗
+            </button>
+          </div>
+          <button class="header-cta" id="header-cta" type="button">联系我</button>
+          <button
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="展开导航菜单"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+      <div class="mobile-drawer" id="mobile-drawer">
+        <div class="mobile-drawer-links" id="mobile-drawer-links"></div>
+      </div>
+    </header>
+
+    <div class="page-frame">
+      <main id="app-main">
+        <!-- Fallback semantic content for crawlers and non-JS readers -->
+        <section class="section-band">
+          <h1>用 AI 重塑生意，一点一点攒复利。</h1>
+          <p>
+            Hi，我是谬误。三年小红书内容电商实战，累计营业额约 300 万、利润约 130 万、出单二十余万单；半年小红书全自动化 AI 经验，现在正在用 AI 重塑小红书电商。
+          </p>
+          <p>
+            提供服务：1. 内容获客工作台全流程搭建陪跑；2. 超级 AI 助理全板块搭建陪跑；3. AI 原生小红书内容电商陪跑（包跑通）；4. 终身服务会员（¥14,760）。
+          </p>
+          <p>
+            微信：zengZKJ · 公众号：谬误u · 抖音：谬误.AI（80975500070）· X：@miuwu2304
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-left">
+        <span style="font-family: var(--font-serif); color: var(--text); font-size: 14px;">miuwuu.</span>
+        <span>© 2026 谬误 · 用 AI 重塑生意，一点一点攒复利</span>
+      </div>
+      <div class="footer-links">
+        <a href="./llms.txt" target="_blank" rel="noopener">llms.txt</a>
+        <button
+          type="button"
+          data-footer-copy="zengZKJ"
+          data-footer-msg="已复制微信号：zengZKJ"
+        >
+          微信 · zengZKJ
+        </button>
+        <button
+          type="button"
+          data-footer-copy="谬误u"
+          data-footer-msg="已复制公众号名：谬误u"
+        >
+          公众号 · 谬误u
+        </button>
+        <button
+          type="button"
+          data-footer-copy="80975500070"
+          data-footer-msg="已复制抖音号：80975500070"
+        >
+          抖音 · 谬误.AI
+        </button>
+        <a href="https://x.com/miuwu2304" target="_blank" rel="noopener noreferrer">X · @miuwu2304 ↗</a>
+      </div>
+    </footer>
+
+    <!-- Native Modal Reader Dialog -->
+    <dialog class="reader-dialog" id="reader-dialog" aria-labelledby="dialog-meta">
+      <div class="dialog-header">
+        <span
+          id="dialog-meta"
+          style="font-family: var(--font-mono); font-size: 12px; color: var(--text-muted);"
+        ></span>
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="关闭窗口">
+          ✕
+        </button>
+      </div>
+      <div class="dialog-body" id="dialog-content"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./site-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
