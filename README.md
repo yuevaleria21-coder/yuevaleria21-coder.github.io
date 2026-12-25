@@ -20,12 +20,14 @@
   ```
   浏览器访问 `http://127.0.0.1:8099/`。
 
-## 上线状态与文件清单（v1.3）
+## 上线状态与文件清单（v1.3 · 已上线）
 
+- **线上公网地址**：`https://yuevaleria21-coder.github.io/`
+- **GitHub 仓库**：`https://github.com/yuevaleria21-coder/yuevaleria21-coder.github.io`（`main` 分支根目录，以后改完 `git push` 约 30 秒自动更新线上）
 - 已内置航海家现场生活照：`assets/portrait.jpg`（已调好黄金构图 `object-position: 50% 22%`）。
 - 已内置渠道：个人微信 `zengZKJ`、公众号 `谬误u`、抖音 `谬误.AI (80975500070)`、X `https://x.com/miuwu2304`。
 - 已内置服务矩阵：1. 内容获客工作台全流程搭建陪跑；2. 超级 AI 助理全板块搭建陪跑；3. AI 原生小红书内容电商陪跑（包跑通）；4. 终身服务会员（¥14,760）。
-- 已打包纯静态部署包：`谬误个人主页_上线包.zip`（可直接拖拽至 Cloudflare Pages Direct Upload 免费永久上线；不建议把带价格的商业服务页直接覆盖到个人非经营性 ICP 备案的 `miuwuu.cn`）。
+- 后续绑定独立海外域名（如 `miuwuu.com`）时，在 GitHub 仓库 Settings → Pages → Custom domain 填入域名即可。
 
 ## 隐私与脱敏自检
 

@@ -1642,6 +1642,18 @@ html[data-theme="light"] .portrait-media {
   flex-wrap: wrap;
 }
 
+.community-strip {
+  margin-top: 16px;
+  padding: 26px 30px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
 /* Full Membership Card on /collab */
 .membership-card {
   display: grid;
@@ -2107,7 +2119,8 @@ dialog.reader-dialog::backdrop {
     grid-template-columns: 1fr;
     padding: 26px;
   }
-  .home-membership-strip {
+  .home-membership-strip,
+  .community-strip {
     flex-direction: column;
     align-items: flex-start;
   }

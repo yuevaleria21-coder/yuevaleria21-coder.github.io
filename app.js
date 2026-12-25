@@ -603,6 +603,40 @@
             </div>
           </div>
         </div>
+
+        ${
+          DATA.collab.community
+            ? `
+              <div class="community-strip">
+                <div>
+                  <div class="pillar-meta" style="margin-bottom:8px;">
+                    <span class="pillar-num">${escapeHtml(DATA.collab.community.index)}</span>
+                    <span>${escapeHtml(DATA.collab.community.tag)}</span>
+                    <span class="service-badge">${escapeHtml(DATA.collab.community.badge)}</span>
+                  </div>
+                  <h3 class="home-membership-title" style="font-size:21px;">${escapeHtml(
+                    DATA.collab.community.title
+                  )}</h3>
+                  <p class="home-membership-desc">${escapeHtml(DATA.collab.community.summary)}</p>
+                </div>
+                <div class="home-membership-actions">
+                  <button
+                    class="btn-pill-outline"
+                    type="button"
+                    data-copy="${escapeHtml(DATA.meta.wechatId)}"
+                    data-copy-msg="已复制微信号 zengZKJ，添加请备注「2027AI」"
+                  >加微信备注「2027AI」入群</button>
+                  <button
+                    class="chip-btn"
+                    type="button"
+                    data-go="contact"
+                    data-go-topic="${escapeHtml(DATA.collab.community.topic)}"
+                  >了解入群方式 →</button>
+                </div>
+              </div>
+            `
+            : ""
+        }
       </section>
 
       <section class="section-band is-compact">
@@ -965,6 +999,48 @@
           </div>
         </article>
       </section>
+
+      ${
+        DATA.collab.community
+          ? `
+            <section class="section-band">
+              <div class="section-head">
+                <div class="section-title-wrap">
+                  <h2 class="section-title">2027 AI 交流群</h2>
+                  <span class="section-en">2027 AI Community</span>
+                </div>
+              </div>
+              <article class="community-strip" style="margin-top:0;">
+                <div style="max-width:680px;">
+                  <div class="pillar-meta" style="margin-bottom:10px;">
+                    <span class="pillar-num">${escapeHtml(DATA.collab.community.index)}</span>
+                    <span>${escapeHtml(DATA.collab.community.tag)}</span>
+                  </div>
+                  <h3 class="home-membership-title">${escapeHtml(DATA.collab.community.title)}</h3>
+                  <p class="home-membership-desc">${escapeHtml(DATA.collab.community.summary)}</p>
+                  <ul class="fit-list" style="margin-top:14px;">
+                    ${DATA.collab.community.highlights
+                      .map((h) => `<li><span class="fit-dot"></span><span>${escapeHtml(h)}</span></li>`)
+                      .join("")}
+                  </ul>
+                </div>
+                <div class="membership-aside-actions" style="min-width:220px;">
+                  <button
+                    class="btn-solid-primary"
+                    style="justify-content:center;"
+                    type="button"
+                    data-copy="${escapeHtml(DATA.meta.wechatId)}"
+                    data-copy-msg="已复制微信号 zengZKJ，添加请备注「2027AI」"
+                  >复制微信 zengZKJ 入群</button>
+                  <div style="font-family:var(--font-mono);font-size:12px;color:var(--text-muted);text-align:center;">
+                    ${escapeHtml(DATA.collab.community.joinHint)}
+                  </div>
+                </div>
+              </article>
+            </section>
+          `
+          : ""
+      }
 
       <section class="section-band">
         <div class="section-head">
