@@ -197,103 +197,103 @@
     if (type === "brain") {
       return `
         <div class="diagram-header">
-          <span>LOCAL SHARED BRAIN</span>
-          <span>v3 · 3 LAYERS</span>
+          <span>电脑里的总文件夹</span>
+          <span>分 3 层放好</span>
         </div>
         <div class="diagram-body">
           <div class="diagram-node is-highlight">
-            <strong>01 全局层 · 关于我 & 核心原则</strong>
-            <span>必读地图</span>
+            <strong>第 1 层 · 我是谁 & 大原则</strong>
+            <span>开工先读</span>
           </div>
           <div class="diagram-node">
-            <strong>02 业务层 · 流程、原件与复盘</strong>
-            <span>当轮写回</span>
+            <strong>第 2 层 · 各个项目的资料与经验</strong>
+            <span>当场记下</span>
           </div>
           <div class="diagram-node">
-            <strong>03 快照层 · 本地白名单回退</strong>
-            <span>一秒回滚</span>
+            <strong>第 3 层 · 本地备份随时可撤销</strong>
+            <span>一秒恢复</span>
           </div>
         </div>
         <div class="diagram-header">
-          <span>物理分窗 · 大脑合一</span>
-          <span>0 传话筒</span>
+          <span>换什么 AI 都记得我</span>
+          <span>不用当传话筒</span>
         </div>
       `;
     }
     if (type === "pipeline") {
       return `
         <div class="diagram-header">
-          <span>60-POINT AI PIPELINE</span>
-          <span>48H LOOP</span>
+          <span>简单好用的 AI 流水线</span>
+          <span>两天看真数据</span>
         </div>
         <div class="diagram-body">
           <div class="diagram-node">
-            <strong>一线评论清洗 → 抓真实摩擦</strong>
-            <span>六筛子</span>
+            <strong>翻评论区 → 找大家真烦的事</strong>
+            <span>不靠瞎猜</span>
           </div>
           <div class="diagram-node is-highlight">
-            <strong>夜间多岗批产 → 质检与去重</strong>
-            <span>自动接力</span>
+            <strong>晚上 AI 写稿配图 → 自己先检查</strong>
+            <span>自动干完</span>
           </div>
           <div class="diagram-node">
-            <strong>白天手机实发 → 48h 真数据复盘</strong>
-            <span>因果迭代</span>
+            <strong>白天手机发出去 → 两天后看数据改</strong>
+            <span>越改越准</span>
           </div>
         </div>
         <div class="diagram-header">
           <span>300 万营收 · 130 万利润底座</span>
-          <span>脱敏方法论</span>
+          <span>只讲方法不露店</span>
         </div>
       `;
     }
     if (type === "munger") {
       return `
         <div class="diagram-header">
-          <span>DECISION PROTOCOL</span>
-          <span>4 STEPS</span>
+          <span>遇事想清楚的 4 步</span>
+          <span>简单管用</span>
         </div>
         <div class="diagram-body">
           <div class="diagram-node">
-            <strong>剥 · 剥外壳定真题</strong>
-            <span>事实 vs 脑补</span>
+            <strong>第 1 步 · 先分清真假</strong>
+            <span>别靠瞎猜</span>
           </div>
           <div class="diagram-node">
-            <strong>挖 · 挖底牌看结构</strong>
-            <span>激励 & 约束</span>
+            <strong>第 2 步 · 看清大家图什么</strong>
+            <span>找真重点</span>
           </div>
           <div class="diagram-node is-highlight">
-            <strong>砍 · 砍自己防盲区</strong>
-            <span>反方 & 二阶</span>
+            <strong>第 3 步 · 反过来挑自己毛病</strong>
+            <span>防踩大坑</span>
           </div>
           <div class="diagram-node">
-            <strong>押 · 落判断留验点</strong>
-            <span>最小可逆动作</span>
+            <strong>第 4 步 · 先迈一小步试试</strong>
+            <span>错了能退</span>
           </div>
         </div>
       `;
     }
     return `
       <div class="diagram-header">
-        <span>MAC TELEPROMPTER</span>
-        <span>BUILT IN 1 NIGHT</span>
+        <span>苹果电脑极简提词器</span>
+        <span>当晚就做好</span>
       </div>
       <div class="diagram-body">
         <div class="diagram-node is-highlight">
-          <strong>贴近摄像头 · 全文 / 关键词秒切</strong>
-          <span>HOTKEY</span>
+          <strong>紧贴摄像头 · 全文和关键词秒切</strong>
+          <span>按快捷键</span>
         </div>
         <div class="diagram-node">
-          <strong>演示窗上下错开 · 录屏不穿帮</strong>
-          <span>CLEAN REC</span>
+          <strong>跟演示画面错开 · 录屏不穿帮</strong>
+          <span>干净省心</span>
         </div>
         <div class="diagram-node">
-          <strong>真实卡点 → 当晚做出能用版本</strong>
-          <span>SELF-USE FIRST</span>
+          <strong>自己嫌麻烦 → 当晚就做出能用版</strong>
+          <span>先自己用顺</span>
         </div>
       </div>
       <div class="diagram-header">
-        <span>FROM FRICTION TO TOOL</span>
-        <span>MIUWUU LAB</span>
+        <span>有小麻烦就自己造工具</span>
+        <span>谬误实验室</span>
       </div>
     `;
   }
@@ -438,17 +438,16 @@
         <div class="exploring-block">
           <div class="section-head" style="margin-bottom:18px;">
             <div class="section-title-wrap">
-              <h2 class="section-title" style="font-size:1.45rem;">最近在研究</h2>
-              <span class="section-en">Currently exploring</span>
+              <h2 class="section-title" style="font-size:1.45rem;">最近在琢磨的事</h2>
             </div>
-            <button class="section-action" type="button" data-go="lab">进入实验室 ↗</button>
+            <button class="section-action" type="button" data-go="lab">进实验室看看 ↗</button>
           </div>
           <div class="exploring-list">
             ${DATA.exploring
               .map(
                 (item) => `
                   <button class="exploring-row" type="button" data-go="${escapeHtml(item.route)}">
-                    <span class="exploring-name">${escapeHtml(item.name)}</span>
+                    <span class="exploring-name" style="font-family:var(--font-sans);font-weight:500;">${escapeHtml(item.name)}</span>
                     <span class="exploring-summary">${escapeHtml(item.summary)}</span>
                     <span class="exploring-arrow">↗</span>
                   </button>
@@ -462,8 +461,8 @@
       <section class="section-band">
         <div class="section-head">
           <div>
-            <h2 class="section-title">一些正在跑的切片与原稿</h2>
-            <p class="section-sub">关于系统架构、商业判断、效率小工具和真实踩坑，保留了一些当时写下的原话。</p>
+            <h2 class="section-title">我平时怎么做、怎么想</h2>
+            <p class="section-sub">挑了 4 个最真实的片段，点下面的标签切换着看，都是我平时记下的大白话。</p>
           </div>
           <div class="tabs-bar" role="tablist" aria-label="项目与思考切片切换">
             ${DATA.slices
@@ -507,10 +506,10 @@
       <section class="section-band">
         <div class="section-head">
           <div>
-            <h2 class="section-title">正在推进的项目</h2>
-            <p class="section-sub">从三年小红书电商底座出发，用 AI 重塑工作流、搭建个人系统并验证独立小工具。</p>
+            <h2 class="section-title">我现在在做的 4 件事</h2>
+            <p class="section-sub">从做了三年的小红书电商出发，教 AI 帮我干活、养自己的 AI 助理、顺手做小工具。</p>
           </div>
-          <button class="section-action" type="button" data-go="work">展开全部详情 →</button>
+          <button class="section-action" type="button" data-go="work">看完整细节 →</button>
         </div>
 
         <div class="project-index-list">
@@ -541,12 +540,11 @@
         <div class="section-head">
           <div>
             <div class="section-title-wrap">
-              <h2 class="section-title">陪跑服务与终身会员</h2>
-              <span class="section-en">Services & Membership</span>
+              <h2 class="section-title">陪跑服务、终身会员 & 2027 AI 交流群</h2>
             </div>
-            <p class="section-sub">把我亲自跑通的内容获客工作台、超级 AI 助理与 AI 原生小红书电商系统，通过 1 对 1 陪跑或终身服务直接落到你的业务里。</p>
+            <p class="section-sub">把我亲手试过、真管用的几套办法直接搬到你的生意里，想细聊或想进群，直接加我微信就行。</p>
           </div>
-          <button class="section-action" type="button" data-go="collab">查看全部服务细节 →</button>
+          <button class="section-action" type="button" data-go="collab">看全部服务细节 →</button>
         </div>
 
         <div class="services-grid">
@@ -794,7 +792,7 @@
   }
 
   function renderNotes() {
-    const categories = ["全部", "AI 与工作方式", "商业与判断", "真实随笔"];
+    const categories = ["全部", "用 AI 干活", "怎么想问题", "平时随笔"];
     const featured = DATA.articles.filter((a) => a.featured);
     const filtered =
       state.activeCategory === "全部"
@@ -803,18 +801,18 @@
 
     return `
       <section class="section-band is-compact">
-        <h1 class="page-hero-title">文章与思考</h1>
+        <h1 class="page-hero-title">我写的文章和随笔</h1>
         <p class="page-hero-desc">
-          关于 AI 工作流、小红书电商实操、芒格思考框架，以及一些平时冒出来的真实念头。全部来自一手踩坑，点击任意一篇可直接在站内读完。
+          写的都是我平时怎么用 AI 干活、怎么想清楚问题，还有踩过的真实大坑。点任意一篇就能直接在这里读完。
         </p>
       </section>
 
       <section class="section-band">
         <div class="section-head">
           <div class="section-title-wrap">
-            <h2 class="section-title">精选长文与方法</h2>
+            <h2 class="section-title">最推荐先看这 3 篇</h2>
           </div>
-          <span class="section-en">点击卡片站内全文阅读</span>
+          <span class="section-en">点卡片就能直接读</span>
         </div>
         <div class="featured-articles-grid">
           ${featured
