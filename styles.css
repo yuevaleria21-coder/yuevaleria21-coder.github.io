@@ -315,6 +315,7 @@ textarea:focus-visible {
   border-left: 1px solid var(--grid-line);
   border-right: 1px solid var(--grid-line);
   min-height: calc(100vh - 68px);
+  overflow-x: hidden;
 }
 
 .section-band {
@@ -1970,6 +1971,29 @@ dialog.reader-dialog {
 dialog.reader-dialog::backdrop {
   background: var(--backdrop);
   backdrop-filter: blur(6px);
+}
+
+.dialog-fallback-backdrop {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--backdrop);
+  z-index: 109;
+  display: none;
+}
+.dialog-fallback-backdrop.is-open {
+  display: block;
+}
+dialog.reader-dialog.is-fallback-open {
+  display: block;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  z-index: 110;
 }
 
 .dialog-header {

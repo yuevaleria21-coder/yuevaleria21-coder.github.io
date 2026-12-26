@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuevaleria21-coder.github.io/sitemap.xml

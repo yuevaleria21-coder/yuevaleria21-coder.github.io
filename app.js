@@ -717,17 +717,16 @@
   function renderLab() {
     return `
       <section class="section-band is-compact">
-        <h1 class="page-hero-title">谬误的实验室</h1>
+        <h1 class="page-hero-title">我的 AI 小实验</h1>
         <p class="page-hero-desc">
-          一些正在研究的问题、为了解决自己真实麻烦做出来的工具和 Skill，以及一两个小时搓出来的互动小实验。有的已经天天在用，有的还在反复推翻重写。
+          平时干活嫌麻烦，顺手让 AI 做出来的小工具和小实验。有的我已经天天离不开，有的还在边用边改。
         </p>
       </section>
 
       <section class="section-band">
         <div class="section-head">
           <div class="section-title-wrap">
-            <h2 class="section-title">正在研究</h2>
-            <span class="section-en">Current explorations</span>
+            <h2 class="section-title">最近在琢磨的 3 件事</h2>
           </div>
         </div>
         <div class="lab-explore-grid">
@@ -739,7 +738,7 @@
                     <span class="pillar-num">0${idx + 1}</span>
                     <span>${escapeHtml(e.label)}</span>
                   </div>
-                  <h3 class="pillar-title" style="font-family:var(--font-mono);font-size:17px;">${escapeHtml(
+                  <h3 class="pillar-title" style="font-size:18px;">${escapeHtml(
                     e.name
                   )}</h3>
                   <p class="pillar-desc" style="margin-bottom:0;">${escapeHtml(e.detail)}</p>
@@ -753,8 +752,7 @@
       <section class="section-band">
         <div class="section-head">
           <div class="section-title-wrap">
-            <h2 class="section-title">自用工具与 Skill 档案</h2>
-            <span class="section-en">Tools & Skills</span>
+            <h2 class="section-title">我自己做出来的小工具</h2>
           </div>
         </div>
         <div class="lab-tool-stack">
@@ -896,7 +894,6 @@
         <div class="section-head">
           <div class="section-title-wrap">
             <h2 class="section-title">三大 1 对 1 陪跑服务</h2>
-            <span class="section-en">1-on-1 Coaching & Implementation</span>
           </div>
           <button
             class="section-action"
@@ -953,7 +950,6 @@
         <div class="section-head">
           <div class="section-title-wrap">
             <h2 class="section-title">旗舰方案 · 终身服务会员</h2>
-            <span class="section-en">Lifetime Membership</span>
           </div>
         </div>
 
@@ -1005,7 +1001,6 @@
               <div class="section-head">
                 <div class="section-title-wrap">
                   <h2 class="section-title">2027 AI 交流群</h2>
-                  <span class="section-en">2027 AI Community</span>
                 </div>
               </div>
               <article class="community-strip" style="margin-top:0;">
@@ -1044,7 +1039,6 @@
         <div class="section-head">
           <div class="section-title-wrap">
             <h2 class="section-title">我做事的三条底线</h2>
-            <span class="section-en">Principles</span>
           </div>
         </div>
         <div class="pillars-grid">
@@ -1107,8 +1101,7 @@
       <section class="section-band">
         <div class="section-head">
           <div class="section-title-wrap">
-            <h2 class="section-title">我正在关心的问题</h2>
-            <span class="section-en">What I'm curious about.</span>
+            <h2 class="section-title">我一直很好奇的 3 个问题</h2>
           </div>
         </div>
         <div class="pillars-grid">
@@ -1131,8 +1124,7 @@
       <section class="section-band">
         <div class="section-head">
           <div class="section-title-wrap">
-            <h2 class="section-title">走过的节点</h2>
-            <span class="section-en">Timeline</span>
+            <h2 class="section-title">这几年走过来的路</h2>
           </div>
         </div>
         <div class="timeline-list">
@@ -1261,6 +1253,29 @@
      Article Modal Reader
      ======================================================================== */
 
+  function ensureFallbackBackdrop() {
+    let bd = document.getElementById("dialog-fallback-backdrop");
+    if (!bd) {
+      bd = document.createElement("div");
+      bd.id = "dialog-fallback-backdrop";
+      bd.className = "dialog-fallback-backdrop";
+      bd.addEventListener("click", closeDialog);
+      document.body.appendChild(bd);
+    }
+    return bd;
+  }
+
+  function closeDialog() {
+    const dialog = document.getElementById("reader-dialog");
+    if (!dialog) return;
+    if (typeof dialog.close === "function" && dialog.open) {
+      dialog.close();
+    }
+    dialog.classList.remove("is-fallback-open");
+    const bd = document.getElementById("dialog-fallback-backdrop");
+    if (bd) bd.classList.remove("is-open");
+  }
+
   function openArticle(articleId) {
     const article = DATA.articles.find((a) => a.id === articleId);
     const dialog = document.getElementById("reader-dialog");
@@ -1275,7 +1290,14 @@
         更多实战复盘与后续更新同步发布在 公众号「谬误u」、抖音「谬误.AI」与 X。
       </div>
     `;
-    dialog.showModal();
+    if (typeof dialog.showModal === "function") {
+      try {
+        dialog.showModal();
+        return;
+      } catch (_) {}
+    }
+    ensureFallbackBackdrop().classList.add("is-open");
+    dialog.classList.add("is-fallback-open");
   }
 
   /* ========================================================================
@@ -1283,8 +1305,7 @@
      ======================================================================== */
 
   function render() {
-    const dialog = document.getElementById("reader-dialog");
-    if (dialog && dialog.open) dialog.close();
+    closeDialog();
     const main = document.getElementById("app-main");
     if (!main) return;
 
@@ -1419,19 +1440,28 @@
       btn.addEventListener("click", () => navigate(btn.dataset.nav));
     });
 
-    document.getElementById("brand-home")?.addEventListener("click", (e) => {
-      e.preventDefault();
-      navigate("");
-    });
+    const brandHome = document.getElementById("brand-home");
+    if (brandHome) {
+      brandHome.addEventListener("click", (e) => {
+        e.preventDefault();
+        navigate("");
+      });
+    }
 
-    document.getElementById("header-cta")?.addEventListener("click", () => {
-      navigate("contact");
-    });
+    const headerCta = document.getElementById("header-cta");
+    if (headerCta) {
+      headerCta.addEventListener("click", () => {
+        navigate("contact");
+      });
+    }
 
-    document.getElementById("mobile-menu-btn")?.addEventListener("click", () => {
-      state.mobileMenuOpen = !state.mobileMenuOpen;
-      updateMobileDrawer();
-    });
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener("click", () => {
+        state.mobileMenuOpen = !state.mobileMenuOpen;
+        updateMobileDrawer();
+      });
+    }
 
     document.querySelectorAll("[data-theme-btn]").forEach((btn) => {
       btn.addEventListener("click", () => setTheme(btn.dataset.themeBtn));
@@ -1440,11 +1470,15 @@
     // Dialog light-dismiss (click backdrop or close button)
     const dialog = document.getElementById("reader-dialog");
     if (dialog) {
-      document.getElementById("dialog-close")?.addEventListener("click", () => {
-        dialog.close();
-      });
+      const dialogClose = document.getElementById("dialog-close");
+      if (dialogClose) {
+        dialogClose.addEventListener("click", closeDialog);
+      }
       dialog.addEventListener("click", (ev) => {
-        if (ev.target === dialog) dialog.close();
+        if (ev.target === dialog) closeDialog();
+      });
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape") closeDialog();
       });
     }
 
