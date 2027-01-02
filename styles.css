@@ -2041,6 +2041,17 @@ dialog.reader-dialog.is-fallback-open {
   color: var(--text-secondary);
 }
 
+.dialog-body h3.dialog-subhead {
+  margin: 28px 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 500;
+  color: var(--text);
+}
+
 /* Toast Notification */
 .toast {
   position: fixed;

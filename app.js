@@ -506,8 +506,8 @@
       <section class="section-band">
         <div class="section-head">
           <div>
-            <h2 class="section-title">我现在在做的 4 件事</h2>
-            <p class="section-sub">从做了三年的小红书电商出发，教 AI 帮我干活、养自己的 AI 助理、顺手做小工具。</p>
+            <h2 class="section-title">我现在在做的 ${DATA.projects.length} 件事</h2>
+            <p class="section-sub">从做了三年的小红书电商出发，升级多 AI 分工中台、顺手做实战小工具、做全渠道 AI 自媒体，并探索 2027 实战群与企业 Agent 落地。</p>
           </div>
           <button class="section-action" type="button" data-go="work">看完整细节 →</button>
         </div>
@@ -668,7 +668,7 @@
       <section class="section-band is-compact">
         <h1 class="page-hero-title">正在做的项目</h1>
         <p class="page-hero-desc">
-          不讲虚的商业宏图，这里只放我当下真正在跑、每天用现实数据校验的四条线。对外完整分享思路、系统结构和踩坑经验，具体在营品类与店铺保持脱敏。
+          不讲虚的商业宏图，这里只放我当下真正在跑、每天用现实数据校验的 ${DATA.projects.length} 条主线。对外完整分享思路、系统结构和踩坑经验，具体在营品类与店铺保持脱敏。
         </p>
         <div class="metrics-strip" style="margin-top:32px;">
           ${DATA.hero.metrics
@@ -1285,7 +1285,13 @@
       `${article.category} · ${article.date} · ${article.channel}`;
     document.getElementById("dialog-content").innerHTML = `
       <h2>${escapeHtml(article.title)}</h2>
-      ${article.content.map((para) => `<p>${escapeHtml(para)}</p>`).join("")}
+      ${article.content
+        .map((para) =>
+          /^【.+】$/.test(para.trim())
+            ? `<h3 class="dialog-subhead">${escapeHtml(para.trim().slice(1, -1))}</h3>`
+            : `<p>${escapeHtml(para)}</p>`
+        )
+        .join("")}
       <div class="boundary-note" style="margin-top:24px;">
         更多实战复盘与后续更新同步发布在 公众号「谬误u」、抖音「谬误.AI」与 X。
       </div>
